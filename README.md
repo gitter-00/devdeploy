@@ -1,4 +1,21 @@
-# DevDeploy
+## Development Environment
+
+- Operating System: Parrot Security OS 7.5
+- Web Server: Apache (XAMPP)
+- PHP Version: 8.2.12
+- Git Version: 2.47.3
+
+## Deployment Learning
+
+This project is being used to practise:
+
+- Git and GitHub
+- Linux server administration
+- Apache configuration
+- Nginx configuration
+- Cloud VPS deployment
+- Domain configuration and HTTPS
+- Continuous Integration and Deployment# DevDeploy
 
 A practical project for learning web development and deployment.
 
